@@ -1,0 +1,119 @@
+
+
+/* =========================
+   PAGE BASE
+========================= */
+.user-home-page {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+.user-hero {
+    text-align: center;
+    padding: 80px 20px 80px;  /* increased image height */
+    position: relative;
+    width: 100%;
+}
+
+
+
+.user-hero--with-image {
+    background-image: url("../assets/village.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* FIX: TITLE COLOR */
+.user-hero__title {
+    font-size: 36px;
+    color: #1e5dbf;   /* govt blue */
+    font-weight: bold;
+}
+
+.user-hero__subtitle {
+    font-size: 18px;
+    margin: 12px 0 28px;
+    color: #444;
+}
+
+
+.user-hero__actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* HERO BUTTONS */
+.hero-btn {
+    padding: 12px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+}
+
+.hero-btn--primary {
+    background: #1e5dbf;
+}
+
+.hero-btn--secondary {
+    background: #2fa36b;
+}
+
+/* =========================
+   ISSUES SECTION
+========================= */
+.user-issues {
+    padding: 60px 20px;
+    text-align: center;
+    background: #eaf2ff;
+}
+
+
+.user-issues__title {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.user-issues__cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* ISSUE CARD */
+.issue-card {
+    background: #ffffff;
+    border-radius: 10px;
+    width: 260px;
+    padding: 15px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    transition: transform 0.2s ease;
+}
+
+.issue-card:hover {
+    transform: translateY(-5px);
+}
+
+.issue-card__image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.issue-card__label {
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 15px;
+}

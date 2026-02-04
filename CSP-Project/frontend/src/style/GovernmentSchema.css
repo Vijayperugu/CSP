@@ -1,0 +1,50 @@
+/* PAGE BASE */
+.scheme-list-page {
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN */
+.scheme-list {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* TITLE */
+.scheme-list__title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+    color: #1e5dbf;
+}
+
+/* SCHEME CARD */
+.scheme-card {
+    background: #ffffff;
+    padding: 22px 26px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* CARD TITLE */
+.scheme-card__title {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1e5dbf;
+}
+
+/* TEXT */
+.scheme-card__text {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* META INFO */
+.scheme-card__meta {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+}

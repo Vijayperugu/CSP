@@ -1,0 +1,86 @@
+/* PAGE BASE */
+.register-complaint-page {
+    background: #f4f7fb;
+}
+
+/* PAGE CONTENT */
+.register-complaint {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.register-complaint__title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* FORM CARD */
+.complaint-form-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* FORM */
+.complaint-form__group {
+    margin-bottom: 20px;
+}
+
+.complaint-form__label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.complaint-form__input,
+.complaint-form__textarea,
+.complaint-form__file {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.complaint-form__textarea {
+    resize: none;
+}
+
+/* ACTIONS */
+.complaint-form__actions {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.complaint-form__submit-btn {
+    background: #2fa36b;
+    color: #fff;
+    border: none;
+    padding: 12px 40px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.complaint-form__submit-btn:hover {
+    background: #248a59;
+}
+.complaint-id-box {
+    margin-top: 25px;
+    padding: 15px;
+    background: #eaf7ef;
+    border-left: 5px solid #2fa36b;
+    border-radius: 6px;
+}
+
+.complaint-id-box__title {
+    font-weight: bold;
+    color: #2fa36b;
+    margin-bottom: 5px;
+}
+
+.complaint-id-box__text {
+    font-size: 14px;
+    color: #333;
+}

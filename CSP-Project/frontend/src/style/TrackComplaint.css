@@ -1,0 +1,73 @@
+/* PAGE BASE */
+.track-complaint-page {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+}
+
+
+
+/* HEADER */
+.track-complaint__header {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+.track-complaint__title {
+    font-size: 26px;
+}
+
+/* SEARCH SECTION */
+.track-complaint__search {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.track-complaint__input {
+    width: 260px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.track-complaint__submit-btn {
+    background: #1e5dbf;
+    color: #fff;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* RESULT CARD */
+.complaint-status-card {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.complaint-status-card__status {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.status-text {
+    font-weight: bold;
+}
+
+.status-text--progress {
+    color: #e67e22;
+}
+
+.complaint-status-card__item {
+    margin-bottom: 10px;
+}
+
+.complaint-status-card__remarks {
+    margin-top: 15px;
+    font-style: italic;
+}

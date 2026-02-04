@@ -1,0 +1,85 @@
+/* PAGE BASE */
+
+/* MAIN */
+.my-complaints {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.my-complaints__title {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* TABLE CARD */
+.complaints-table-card {
+    background: #ffffff;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* TABLE */
+.complaints-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.complaints-table th,
+.complaints-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: center;
+}
+
+.complaints-table th {
+    background: #1e5dbf;
+    color: #fff;
+}
+
+/* STATUS BADGES */
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-badge--pending {
+    background: #f4c430;
+    color: #000;
+}
+
+.status-badge--inprogress {
+    background: #3498db;
+    color: #fff;
+}
+
+.status-badge--resolved {
+    background: #2ecc71;
+    color: #fff;
+}
+
+/* VIEW BUTTON */
+.view-btn {
+    padding: 6px 14px;
+    border-radius: 5px;
+    border: none;
+    background: #1e5dbf;
+    color: #fff;
+    cursor: pointer;
+}
+
+.view-btn:disabled {
+    background: #b0b0b0;
+    cursor: not-allowed;
+}
+
+/* EMPTY TEXT */
+.complaints-empty-text {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #777;
+}

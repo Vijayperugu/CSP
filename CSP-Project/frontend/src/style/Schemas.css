@@ -1,0 +1,64 @@
+/* PAGE BASE */
+.user-schemes-page {
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+.schemes-hero {
+    width: 100vw;
+    min-height: 75vh;
+
+    background-image: url("/static/images/schemes/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 20px;
+}
+
+
+/* TITLE */
+.schemes-hero__title {
+    font-size: 36px;
+    color: #1e5dbf;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* TABS CONTAINER */
+.schemes-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* TAB */
+.schemes-tab {
+    background: #ffffff;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #1e5dbf;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+}
+
+.schemes-tab:hover {
+    background: #1e5dbf;
+    color: #ffffff;
+}
+
+/* ACTIVE TAB */
+.schemes-tab--active {
+    background: #1e5dbf;
+    color: #ffffff;
+}

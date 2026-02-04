@@ -1,0 +1,65 @@
+.auth-page {
+    height: 100vh;
+    background: #f4f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.auth-container {
+    width: 380px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-header__logo {
+    font-size: 24px;
+    color: #2e7df4;
+}
+
+.auth-tabs {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.auth-tabs__btn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-tabs__btn--active {
+    font-weight: bold;
+    color: #2e7df4;
+}
+
+.login-form__field,
+.register-form__field {
+    margin-bottom: 15px;
+}
+
+.login-form__input,
+.register-form__input {
+    width: 100%;
+    padding: 8px;
+}
+
+.login-form__submit-btn,
+.register-form__submit-btn {
+    width: 100%;
+    padding: 10px;
+    background: #2e7df4;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
